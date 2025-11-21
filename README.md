@@ -6,7 +6,7 @@
 
 一分钱一分货，便宜直连易翻车，专线支持的VPN梯子才是王道。以下是2025年的精选推荐。
 
-![](https://www.cnvintage.org/assets/files/2025-03-04/1741102202-30842-d8ee3e81-cb99-441e-9228-b7a26eb16454.jpeg)
+![](https://discuss.d2l.ai/uploads/default/original/3X/8/d/8d795081b7bfb8e15a85e108d784e1899292e94b.jpeg)
 
 ## 2025年顶级机场推荐
 ### 1. 速云梯 - 稳定翻墙机场的首选
